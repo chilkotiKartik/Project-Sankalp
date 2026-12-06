@@ -1,4 +1,15 @@
-# Project-Sankalp
+<div align="center">
+
+<img src="./assets/hero.svg" width="100%" alt="Project Sankalp"/>
+
+<a href="https://github.com/chilkotikartik/Project-Sankalp"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=800&color=00FF9C&center=true&vCenter=true&width=780&height=42&lines=Project%20Sankalp%20%E2%80%94%20TypeScript%3BAI-assisted%20civic%20grievance%20platform%20with%20automated%20triage%20and%20escalation%3BClean%20Architecture%20%C2%B7%20Automated%20Setup%20%C2%B7%20Production%20Ready" alt="Project Sankalp animated summary"/></a>
+
+<img src="https://img.shields.io/badge/TypeScript-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="TypeScript"/>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0A192F,50:112240,100:233554&text=Project-Sankalp&fontColor=E6F1FF&fontSize=54&fontAlignY=38&desc=Team%20Seekers%20%7C%20Professional%20AI%20Civic-Tech%20Platform&descAlignY=60&animation=fadeIn" width="100%" alt="Project Sankalp Header" />
@@ -19,7 +30,7 @@
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## Executive Snapshot
 
@@ -32,7 +43,7 @@ Project-Sankalp is a full-stack civic platform that modernizes complaint handlin
 - Realtime event pipeline for rapid operational awareness
 - Administrator and citizen modules designed for city-scale use
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## Quick Navigation
 
@@ -45,7 +56,7 @@ Project-Sankalp is a full-stack civic platform that modernizes complaint handlin
 - [FAQ](#faq)
 - [Team Seekers](#team-seekers)
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## Key Metrics
 
@@ -58,7 +69,7 @@ Project-Sankalp is a full-stack civic platform that modernizes complaint handlin
 | Realtime events | 5+ |
 | Platforms | Web, Mobile, API |
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## Impact Graphs
 
@@ -98,7 +109,7 @@ gantt
   Resolved and Closed     :a5, after a4, 70m
 ```
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## Architecture
 
@@ -122,7 +133,7 @@ flowchart LR
 - sankalp-ai: Next.js dashboard and web experience
 - sankalp-ai app: Expo mobile application
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## Platform Modules
 
@@ -144,7 +155,7 @@ flowchart LR
 - Priority recommendation signals
 - Extensible AI integration points for advanced analytics
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## Technology Stack
 
@@ -156,7 +167,7 @@ flowchart LR
 | Data | In-memory with migration path to PostgreSQL |
 | AI | Google Generative AI integration points |
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## Quick Start
 
@@ -209,7 +220,7 @@ npm run server:dev
 npm run lint
 ```
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## FAQ
 
@@ -225,7 +236,7 @@ Yes. The repository includes runnable services, modular architecture, and a clea
 
 The design uses queue-driven workloads, realtime events, and role-based control patterns suited for scale.
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## Team Seekers
 
@@ -239,7 +250,7 @@ The design uses queue-driven workloads, realtime events, and role-based control 
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## Footer
 
@@ -263,8 +274,16 @@ The design uses queue-driven workloads, realtime events, and role-based control 
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 ## Copyright
 
 Copyright (c) 2026 Team Seekers. All rights reserved.
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E14,50:00B4FF,100:00FF9C&height=115&section=footer&text=PROJECT%20SANKALP%20%C2%B7%20KARTIK%20CHILKOTI&fontSize=16&fontColor=E2E8F0&fontAlignY=70&animation=fadeIn" width="100%" alt="Footer"/>
+
+</div>
